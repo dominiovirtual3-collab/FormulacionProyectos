@@ -1,0 +1,84 @@
+.miga {	font-family: Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	color: #006600;
+}
+.texto {	font-size: small;
+	font-style: italic;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.enlace {font-family: Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	font-style: normal;
+	font-weight: normal;
+	text-transform: none;
+	color: #339966;
+	text-decoration: underline;
+}
+.style2 {
+	color: #003300;
+	font-style: italic;
+	font-size: small;
+	text-align: justify;
+
+}
+.style3 {
+	font-size: small;
+	width: auto;
+	margin: 5px;
+	padding: 5px;
+	color: #CCCCCC;
+}
+.enlace1 {font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	font-style: normal;
+	font-weight: normal;
+	text-transform: none;
+	color: #339966;
+	text-decoration: underline;
+}
+.titulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: medium;
+	font-weight: bold;
+	color: #006600;
+}
+.subtitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	font-weight: bold;
+	color: #669933;
+}
+.subtitulo2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	color: #669900;
+}
+.textocont {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	color: #000000;
+	text-align: justify;
+
+}
+.ejemplos {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: small;
+	color: #FFFFCC;
+	font-style: italic;
+	font-weight: bold;
+	background-position: center;
+	text-align: right;
+	vertical-align: middle;
+}
+.tablas {
+	border-top-width: thin;
+	border-right-width: thin;
+	border-bottom-width: thin;
+	border-left-width: thin;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-top-color: #006699;
+	border-bottom-color: #009933;
+}
